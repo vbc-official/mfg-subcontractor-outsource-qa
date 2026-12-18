@@ -1,0 +1,17 @@
+{
+  "name": "mfg-subcontractor-outsource-qa",
+  "displayName": "Kiểm soát chất lượng nhà thầu phụ và đơn vị gia công bên ngoài",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/mfg-subcontractor-outsource-qa",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Kiểm soát chất lượng nhà thầu phụ và đơn vị gia công bên ngoài - quy trình đánh giá năng lực, ký Thỏa thuận chất lượng (Quality Agreement) | AI Skill Sản xuất & ISO",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill mfg-subcontractor-outsource-qa cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho mfg-subcontractor-outsource-qa"
+  ]
+}
